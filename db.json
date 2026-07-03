@@ -1,0 +1,102 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": " Ultra move Sonic Headphones",
+      "category": "Electronics",
+      "price": 129.99,
+      "inStock": true,
+      "rating": 4.8,
+      "description": "Noise-canceling over-ear headphones with 40-hour battery life."
+    },
+    {
+      "id": "2",
+      "name": "Desktop Standing Desk",
+      "category": "Furniture",
+      "price": 349.50,
+      "inStock": true,
+      "rating": 4.5,
+      "description": "Motorized adjustable height desk with four memory presets."
+    },
+    {
+      "id": "3",
+      "name": "HydroPeak 32oz Bottle",
+      "category": "Fitness",
+      "price": 24.00,
+      "inStock": false,
+      "rating": 4.2,
+      "description": "Double-walled vacuum insulated stainless steel water bottle."
+    },
+    {
+      "id": "4",
+      "name": "PixelView 27-inch Monitor",
+      "category": "Electronics",
+      "price": 299.99,
+      "inStock": true,
+      "rating": 4.7,
+      "description": "4K UHD IPS display with ultra-thin bezels and HDR support."
+    },
+    {
+      "id": "5",
+      "name": "AeroStep Running Shoes",
+      "category": "Apparel",
+      "price": 85.00,
+      "inStock": true,
+      "rating": 3.9,
+      "description": "Lightweight breathable mesh shoes designed for long-distance trail running."
+    }
+  ],
+  "books": [
+    {
+      "id": "b1",
+      "title": "Yesteryear",
+      "author": "Caro Claire Burke",
+      "genre": "Speculative Fiction",
+      "price": 28.99,
+      "publishedYear": 2026,
+      "description": "A social media influencer living a 'tradwife' lifestyle wakes up in the brutal reality of 1805.",
+      "rating": 4.2
+    },
+    {
+      "id": "b2",
+      "title": "Rites of the Starling",
+      "author": "Devney Perry",
+      "genre": "Romantasy",
+      "price": 19.99,
+      "publishedYear": 2026,
+      "description": "The second installment in the Shield of Sparrows series, blending high-stakes magic with intense romance.",
+      "rating": 4.6
+    },
+    {
+      "id": "b3",
+      "title": "Dear Debbie",
+      "author": "Freida McFadden",
+      "genre": "Psychological Thriller",
+      "price": 15.50,
+      "publishedYear": 2026,
+      "description": "An advice columnist decides to take her own dangerous advice when her life spirals out of control.",
+      "rating": 4.0
+    },
+    {
+      "id": "b4",
+      "title": "The Ministry for the Future",
+      "author": "Kim Stanley Robinson",
+      "genre": "Cli-Fi",
+      "price": 18.00,
+      "publishedYear": 2020,
+      "description": "A visionary novel about a global agency established to advocate for the world's future generations.",
+      "rating": 4.1
+    },
+    {
+      "id": "b5",
+      "title": "Mad Mabel",
+      "author": "Sally Hepworth",
+      "genre": "Cozy Mystery",
+      "price": 26.00,
+      "publishedYear": 2026,
+      "description": "A heartwarming domestic thriller featuring a cranky but charming protagonist with a mysterious past.",
+      "rating": 4.4
+    }
+  ]
+
+}
